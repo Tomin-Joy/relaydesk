@@ -1,0 +1,6 @@
+# Line endings are normalised so the Vercel/Linux build and the Windows checkout agree.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.ico binary

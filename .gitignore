@@ -1,0 +1,19 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+# written by `next dev` (Next.js 16 agent rules), not part of the project
+AGENTS.md
+
+# local environment and data (the local database lives in %USERPROFILE%\.relaydesk by default)
+.env
+.env*.local
+.data/
+test-results/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vercel

@@ -1,0 +1,37 @@
+{
+  "name": "relaydesk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Secure, phone-friendly relay between you and your Claude Code sessions: questions with option buttons, answers, commands and progress updates, with push notifications. Deploys to Vercel or Render.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.mts",
+    "icons": "node tools/make-icons.mjs",
+    "diagnose": "node tools/diagnose.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "next": "16.4.6",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "web-push": "4.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/web-push": "3.6.4",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
